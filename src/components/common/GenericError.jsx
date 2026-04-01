@@ -14,17 +14,17 @@ export default function GenericError() {
         <AlertOctagon className="w-8 h-8 text-red-600" />
       </div>
       <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-2 text-center">
-        {t("errors.title")}
+        {t("genericError.title")}
       </h3>
       <p className="text-sm sm:text-base text-gray-500 max-w-sm text-center mb-6">
-        {t("errors.description")}
+        {t("genericError.description")}
       </p>
       <button
         onClick={handleRefresh}
         className="flex items-center justify-center gap-2 px-6 py-2.5 bg-white border border-gray-300 text-gray-700 hover:bg-gray-50 hover:text-orange-600 font-medium rounded-lg shadow-sm transition-all focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-orange-500"
       >
         <RefreshCw className="w-4 h-4" />
-        {t("errors.retryButton")}
+        {t("genericError.retryButton")}
       </button>
     </div>
   );
