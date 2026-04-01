@@ -1,0 +1,158 @@
+{
+  "commons": {
+    "SUCCESS_DEFAULT": "تمت العملية بنجاح.",
+    "DEFAULT_ERROR": "حدث خطأ ما. يرجى المحاولة مرة أخرى.",
+    "loading": "جاري التحميل...",
+    "nextStep": "الخطوة التالية"
+  },
+  "genericError": {
+    "title": "حدث خطأ ما",
+    "description": "واجهنا خطأ غير متوقع أثناء محاولة تحميل هذه المعلومات. يرجى التحقق من اتصالك والمحاولة مرة أخرى.",
+    "retryButton": "تحديث الصفحة"
+  },
+  "product": {
+    "addProduct": "إضافة منتج جديد",
+    "addProductSubtitle": "اتبع الخطوات لإدراج منتج جديد في متجرك.",
+    "draft": "إنشاء مسودة",
+    "images": "رفع الصور",
+    "variants": "إضافة متغيرات",
+    "publish": "نشر"
+  },
+  "draftProduct": {
+    "nameEn": "الاسم (إنجليزي)",
+    "nameAr": "الاسم (عربي)",
+    "descriptionEn": "الوصف (إنجليزي)",
+    "descriptionAr": "الوصف (عربي)",
+    "category": "الفئة",
+    "selectCategory": "اختر فئة"
+  },
+  "productImages": {
+    "maxImagesWarning": "يمكنك رفع ما يصل إلى 5 صور فقط.",
+    "clickOrDrag": "انقر أو اسحب الصور للرفع",
+    "uploaded": "مرفوعة"
+  },
+  "productVariants": {
+    "variant": "متغير",
+    "nameEn": "الاسم (إنجليزي)",
+    "nameAr": "الاسم (عربي)",
+    "price": "السعر",
+    "comparePrice": "السعر قبل الخصم",
+    "stock": "المخزون",
+    "addAnotherVariant": "إضافة متغير آخر",
+    "reviewPublish": "مراجعة ونشر"
+  },
+  "publishProduct": {
+    "summary": "ملخص المنتج",
+    "name": "الاسم",
+    "category": "الفئة",
+    "images": "الصور",
+    "variants": "المتغيرات",
+    "configured": "تم إعدادها",
+    "publishing": "جاري النشر...",
+    "publishProduct": "نشر المنتج",
+    "uploaded": "مرفوعة"
+  },
+  "productFilter": {
+    "searchProducts": "البحث عن المنتجات...",
+    "minPrice": "الحد الأدنى",
+    "maxPrice": "الحد الأقصى",
+    "perPage": "لكل صفحة",
+    "clearFilters": "مسح الفلاتر",
+    "applyFilters": "تطبيق"
+  },
+  "productPagination": {
+    "showing": "عرض",
+    "of": "من أصل",
+    "results": "نتائج"
+  },
+  "productTable": {
+    "productInfo": "المنتج",
+    "stock": "إجمالي المخزون",
+    "actions": "الإجراءات",
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "seeDetails": "عرض التفاصيل",
+    "deactivate": "تعطيل",
+    "activate": "تنشيط",
+    "noProductsFound": "لم يتم العثور على منتجات.",
+    "category": "الفئة",
+    "price": "السعر",
+    "status": "الحالة",
+    "units": "وحدات"
+  },
+  "manageProducts": {
+    "manageProduct": "إدارة المنتجات",
+    "productsSubtitle": "عرض وتصفية وإدارة المخزون الخاص بك.",
+    "addProduct": "إضافة منتج",
+    "confirmDelete": "هل أنت متأكد أنك تريد حذف هذا؟"
+  },
+  "productDetail": {
+    "editProduct": "تعديل المنتج",
+    "images": "الصور",
+    "productDetails": "تفاصيل المنتج",
+    "category": "الفئة",
+    "status": "الحالة",
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "description": "الوصف",
+    "source": "المصدر",
+    "variants": "الأنواع",
+    "sku": "رمز SKU",
+    "name": "الاسم",
+    "price": "السعر",
+    "stock": "المخزون",
+    "actions": "الإجراءات",
+    "editVariant": "تعديل النوع",
+    "noVariants": "لم يتم العثور على أنواع."
+  },
+  "manageCategories": {
+    "categories": "إدارة الفئات",
+    "categoriesSubtitle": "أنشئ وحرّر ونظّم فئات المنتجات الخاصة بك.",
+    "addCategory": "إضافة فئة",
+    "searchCategories": "البحث بالاسم أو الرابط..."
+  },
+  "categoryTable": {
+    "categoryName": "الفئة (إنجليزي / عربي)",
+    "categorDescription": "الوصف (إنجليزي / عربي)",
+    "actions": "الإجراءات",
+    "active": "نشط",
+    "inactive": "غير نشط",
+    "edit": "تعديل",
+    "deactivate": "تعطيل",
+    "activate": "تنشيط",
+    "noCategoriesFound": "لم يتم العثور على فئات.",
+    "slug": "الرابط",
+    "status": "الحالة",
+    "show": "عرض",
+    "previous": "السابق",
+    "next": "التالي",
+    "page": "الصفحة"
+  },
+  "categoryModal": {
+    "editCategory": "تعديل الفئة",
+    "addCategory": "إضافة فئة",
+    "nameEn": "الاسم (بالإنجليزية)",
+    "nameAr": "الاسم (بالعربية)",
+    "descriptionEn": "الوصف (بالإنجليزية)",
+    "descriptionAr": "الوصف (بالعربية)",
+    "cancel": "إلغاء",
+    "saving": "جاري الحفظ...",
+    "save": "حفظ الفئة"
+  },
+  "header": {
+    "adminTitle": "لوحة التحكم",
+    "complaints": "شكاوى العملاء",
+    "profile": "ملفي الشخصي",
+    "signOut": "تسجيل الخروج",
+    "search": "البحث عن الطلبات، العملاء، أو المنتجات...",
+    "language": "اللغة"
+  },
+  "footer": {
+    "title": "لوحة التحكم",
+    "allRightsReserved": "جميع الحقوق محفوظة.",
+    "documentation": "التوثيق",
+    "support": "الدعم الفني",
+    "terms": "الشروط والسياسات",
+    "version": "الإصدار 2.4.1"
+  }
+}
