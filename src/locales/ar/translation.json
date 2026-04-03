@@ -83,8 +83,7 @@
   "manageProducts": {
     "manageProduct": "إدارة المنتجات",
     "productsSubtitle": "عرض وتصفية وإدارة المخزون الخاص بك.",
-    "addProduct": "إضافة منتج",
-    "confirmDelete": "هل أنت متأكد أنك تريد حذف هذا؟"
+    "addProduct": "إضافة منتج"
   },
   "productDetail": {
     "editProduct": "تعديل المنتج",
@@ -104,6 +103,17 @@
     "actions": "الإجراءات",
     "editVariant": "تعديل النوع",
     "noVariants": "لم يتم العثور على أنواع."
+  },
+  "editProductImage": {
+    "editImages": "تعديل الصور",
+    "currentImages": "الصور الحالية",
+    "remove": "إزالة",
+    "newImages": "إضافة صور جديدة",
+    "browseFiles": "تصفح",
+    "noNewImages": "لم يتم اختيار صور جديدة",
+    "cancel": "إلغاء",
+    "save": "حفظ التغييرات",
+    "saving": "جاري الحفظ..."
   },
   "manageCategories": {
     "categories": "إدارة الفئات",

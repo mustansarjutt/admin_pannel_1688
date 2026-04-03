@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { X } from "lucide-react";
+import { X, Loader2 } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 export default function EditProductModal({
@@ -11,6 +11,8 @@ export default function EditProductModal({
 }) {
   const { t } = useTranslation();
   const [formData, setFormData] = useState({});
+
+  const [isLoading, setIsLoading] = useState(false);
 
   useEffect(() => {
     if (isOpen) {
@@ -33,7 +35,8 @@ export default function EditProductModal({
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    onSave(formData);
+    const { id, ...payload } = formData;
+    onSave(id, payload, setIsLoading, setFormData);
   };
 
   const isProduct = type === "product";
@@ -47,7 +50,6 @@ export default function EditProductModal({
         className="bg-white rounded-xl shadow-xl w-full max-w-2xl max-h-[90vh] flex flex-col overflow-hidden animate-in fade-in zoom-in-95 duration-200"
         onClick={(e) => e.stopPropagation()}
       >
-        {/* Header */}
         <div className="flex items-center justify-between px-6 py-4 border-b border-gray-100 bg-gray-50/50">
           <h3 className="text-lg font-semibold text-gray-900">{title}</h3>
           <button
@@ -58,11 +60,8 @@ export default function EditProductModal({
             <X className="w-5 h-5" />
           </button>
         </div>
-
-        {/* Body */}
         <div className="p-6 overflow-y-auto custom-scrollbar">
           <form id="edit-form" onSubmit={handleSubmit} className="space-y-6">
-            {/* --- PRODUCT FIELDS --- */}
             {isProduct && (
               <>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -127,7 +126,6 @@ export default function EditProductModal({
                 </div>
               </>
             )}
-            {/* --- VARIANT FIELDS --- */}
             {!isProduct && (
               <>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
@@ -227,7 +225,6 @@ export default function EditProductModal({
             )}
           </form>
         </div>
-        {/* Footer Actions */}
         <div className="flex items-center justify-end gap-3 px-6 py-4 border-t border-gray-100 bg-gray-50/50">
           <button
             type="button"
@@ -239,9 +236,17 @@ export default function EditProductModal({
           <button
             type="submit"
             form="edit-form"
-            className="px-4 py-2 text-sm font-medium text-white bg-blue-600 rounded-lg hover:bg-blue-700 transition-colors shadow-sm"
+            disabled={isLoading}
+            className={`px-4 py-2 text-sm font-medium text-white ${isLoading ? "bg-blue-500 cursor-not-allowed" : "bg-blue-600"} rounded-lg hover:bg-blue-700 transition-colors shadow-sm`}
           >
-            {t("admin.saveChanges", "Save Changes")}
+            {isLoading ? (
+              <>
+                <Loader2 className="w-4 h-4 animate-spin mr-1" />
+                <span>{t("commons.loading")}</span>
+              </>
+            ) : (
+              t("admin.saveChanges", "Save Changes")
+            )}
           </button>
         </div>
       </div>

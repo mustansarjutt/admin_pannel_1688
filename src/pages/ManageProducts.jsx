@@ -9,6 +9,7 @@ import { toast } from "react-hot-toast";
 import GenericError from "../components/common/GenericError";
 import CustomLoader from "../components/common/CustomLoader";
 import { useNavigate } from "react-router-dom";
+import { toggleProductStatus } from "../api/products/toggleProductStatus";
 
 export default function ManageProducts() {
   const { t } = useTranslation();
@@ -55,19 +56,14 @@ export default function ManageProducts() {
     setQueryParams((prev) => ({ ...prev, page: newPage }));
   };
 
-  const handleToggleStatus = (id) => {
-    setProducts(
-      products.map((p) => (p.id === id ? { ...p, isActive: !p.isActive } : p)),
-    );
-  };
+  const handleToggleStatus = async (productId) => {
+    const { success, message } = await toggleProductStatus(productId);
 
-  const handleDeleteProduct = (id) => {
-    if (
-      window.confirm(
-        t("manageProducts.confirmDelete", "Are you sure you want to delete this?"),
-      )
-    ) {
-      setProducts(products.filter((p) => p.id !== id));
+    if (success) {
+      toast.success(message);
+      await fetchProducts();
+    } else {
+      toast.error(message);
     }
   };
 
@@ -102,9 +98,7 @@ export default function ManageProducts() {
         />
         <ProductTable
           products={products}
-          onEdit={(id) => console.log("Edit:", id)}
           onToggleStatus={handleToggleStatus}
-          onDelete={handleDeleteProduct}
         />
         <ProductPagination meta={meta} onPageChange={handlePageChange} />
       </div>

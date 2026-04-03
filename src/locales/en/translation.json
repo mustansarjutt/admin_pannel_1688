@@ -83,8 +83,7 @@
   "manageProducts": {
     "manageProduct": "Manage Products",
     "productsSubtitle": "View, filter, and manage your inventory.",
-    "addProduct": "Add Product",
-    "confirmDelete": "Are you sure you want to delete this?"
+    "addProduct": "Add Product"
   },
   "productDetail": {
     "editProduct": "Edit Product",
@@ -104,6 +103,17 @@
     "actions": "Actions",
     "editVariant": "Edit Variant",
     "noVariants": "No variants found."
+  },
+  "editProductImage": {
+    "editImages": "Edit Images",
+    "currentImages": "Current Images",
+    "remove": "Remove",
+    "newImages": "Add New Images",
+    "browseFiles": "Browse",
+    "noNewImages": "No new images selected",
+    "cancel": "Cancel",
+    "save": "Save Changes",
+    "saving": "Saving..."
   },
   "manageCategories": {
     "categories": "Manage Categories",

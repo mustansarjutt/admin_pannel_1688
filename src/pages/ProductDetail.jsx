@@ -14,9 +14,11 @@ import CustomLoader from "../components/common/CustomLoader";
 import GenericError from "../components/common/GenericError";
 import { getProduct } from "../api/categories/getProduct";
 import EditProductModal from "../components/product/EditProductModal";
+import EditImagesModal from "../components/product/EditImageModal";
 import { updateProduct } from "../api/products/updateProduct";
 import { toast } from "react-hot-toast";
 import { updateVariant } from "../api/products/updateVariant";
+import { updateProductImage } from "../api/products/updateProductImage";
 
 export default function ProductDetail() {
   const { slug } = useParams();
@@ -29,18 +31,53 @@ export default function ProductDetail() {
   const [modalState, setModalState] = useState({ isOpen: false, type: "" });
   const [editingInitialState, setEditingInitialState] = useState(null);
 
+  const [isImagesModalOpen, setIsImageModalOpen] = useState(false);
+  const [imageModalData, setImageModalData] = useState(null);
+
+  useEffect(() => {
+    console.log(product);
+  }, [product]);
+
   const handleOpenProductEditModal = () => {
-    setEditingInitialState(product);
+    setEditingInitialState({
+      id: product.id,
+      nameEn: product.nameEn,
+      nameAr: product.nameAr,
+      descriptionEn: product.descriptionEn,
+      descriptionAr: product.descriptionAr
+    });
     setModalState({ isOpen: true, type: "product" });
   }
   const handleOpenVariantEditModal = (variant) => {
-    setEditingInitialState(variant);
+    setEditingInitialState({
+      id: variant.id,
+      sku: variant.sku,
+      nameEn: variant.nameEn,
+      nameAr: variant.nameAr,
+      price: variant.price,
+      comparePrice: variant.comparePrice,
+      stock: variant.stock
+    });
     setModalState({ isOpen: true, type: "variant" });
+  }
+
+  const handleOpenImageEditModal = () => {
+    const existingImageUrls = product.images?.map(img => img.url) || [];
+    setImageModalData({
+      id: product.id,
+      existingImages: existingImageUrls
+    });
+    setIsImageModalOpen(true);
   }
 
   const handleCloseModal = () => {
     setEditingInitialState(null);
     setModalState({ isOpen: false, type: "" });
+  }
+
+  const handleCloseEditImageModal = () => {
+    setImageModalData(null);
+    setIsImageModalOpen(false);
   }
 
   const getLocalized = (obj, field) => {
@@ -65,32 +102,25 @@ export default function ProductDetail() {
     fetchProductDetails();
   }, [slug]);
 
-  // const handleUpdateProduct = async (productId, payload) => {
-  //   const { success, message } = await updateProduct(productId, payload);
-
-  //   if (success) {
-  //     toast.success(message);
-  //     await fetchProductDetails()
-  //   } else {
-  //     toast.error(message);
-  //   }
-  // }
-
-  // const handleUpdateVariant = async (variantId, payload) => {
-  //   const { success, message } = await updateVariant(variantId, payload);
-
-  //   if (success) {
-  //     toast.success(message);
-  //     await fetchProductDetails();
-  //   } else {
-  //     toast.error(message);
-  //   }
-  // }
-
-  const handleUpdate = async (id, payload) => {
+  const handleUpdate = async (id, payload, setIsModalLoading, setModalFormData) => {
     const updateFn = modalState.type === "product" ? updateProduct : updateVariant;
 
+    setIsModalLoading(true);
     const {success, message} = await updateFn(id, payload);
+    setIsModalLoading(false);
+
+    if (success) {
+      setModalFormData({});
+      handleCloseModal();
+      toast.success(message);
+      await fetchProductDetails();
+    } else {
+      toast.error(message);
+    }
+  }
+
+  const handleImageUpdate = async (id, formData) => {
+    const { success, message, data: _data } = await updateProductImage(id, formData);
 
     if (success) {
       toast.success(message);
@@ -133,7 +163,10 @@ export default function ProductDetail() {
                   <ImageIcon className="w-5 h-5 text-gray-500" />
                   {t("productDetail.images", "Images")}
                 </h2>
-                <button className="p-1.5 text-gray-500 hover:text-blue-600 hover:bg-blue-50 rounded-md transition-colors">
+                <button
+                  onClick={handleOpenImageEditModal}
+                  className="p-1.5 text-gray-500 hover:text-blue-600 hover:bg-blue-50 rounded-md transition-colors"
+                >
                   <Edit className="w-4 h-4" />
                 </button>
               </div>
@@ -323,9 +356,13 @@ export default function ProductDetail() {
         onClose={handleCloseModal}
         type={modalState.type}
         initialData={editingInitialState}
-        onSave={(data) => {
-          console.log(data);
-        }}
+        onSave={handleUpdate}
+      />
+      <EditImagesModal
+        isOpen={isImagesModalOpen}
+        onClose={handleCloseEditImageModal}
+        initialData={imageModalData}
+        onSave={handleImageUpdate}
       />
     </>
   );
