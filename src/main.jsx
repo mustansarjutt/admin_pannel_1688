@@ -9,9 +9,10 @@ import ManageCategories from './pages/ManageCategories.jsx'
 import ManageProducts from './pages/ManageProducts.jsx'
 import CreateProduct from './pages/CreateProduct.jsx'
 import ProductDetail from './pages/ProductDetail.jsx'
+import OrderComplaints from './pages/OrderComplaints.jsx'
+import UserContacts from './pages/UserContacts.jsx'
 import { Provider } from 'react-redux'
 import { store } from './app/store.js'
-import OrderComplaints from './pages/OrderComplaints.jsx'
 
 const router = createBrowserRouter([
   {
@@ -41,6 +42,10 @@ const router = createBrowserRouter([
       {
         path: "complaints",
         element: <OrderComplaints />
+      },
+      {
+        path: "user-contacts",
+        element: <UserContacts />
       }
     ]
   }

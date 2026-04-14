@@ -3,7 +3,7 @@ import i18n from "../../i18n";
 
 export const markAsSolved = async (complaintId, payload) => {
   try {
-    const { data } = await api.patch(`/complaint/${complaintId}`, payload, {
+    const { data } = await api.patch(`/complaint/${complaintId}/mark-solved`, payload, {
 
     });
 

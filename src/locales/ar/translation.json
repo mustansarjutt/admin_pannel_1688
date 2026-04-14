@@ -174,11 +174,6 @@
     "markAsSolved": "تحديد كمحلول",
     "solved": "تم الحل",
     "pending": "قيد الانتظار",
-    "page": "صفحة",
-    "of": "من",
-    "previous": "السابق",
-    "next": "التالي",
-    "rowsPerPage": "الصفوف لكل صفحة:",
     "noComplaintsTitle": "لم يتم العثور على شكاوى",
     "noComplaintsDesc": "أنت على اطلاع دائم! لا توجد شكاوى مطابقة لعرضك الحالي.",
     "filterALL": "الكل",
@@ -192,6 +187,38 @@
     "adminCommentPlaceholder": "أدخل أي ملاحظات حول كيفية حل هذه المشكلة...",
     "cancel": "إلغاء",
     "confirmSolve": "تأكيد وحل",
-    "solving": "جاري الحل..."
+    "solving": "جاري الحل...",
+    "adminResponse": "رد المسؤول"
+  },
+  "pagination": {
+    "page": "صفحة",
+    "of": "من",
+    "previous": "السابق",
+    "next": "التالي",
+    "rowsPerPage": "الصفوف لكل صفحة:"
+  },
+  "contact": {
+    "notResponded": "لم يتم الرد",
+    "responded": "تم الرد",
+    "userId": "معرف المستخدم",
+    "email": "البريد الإلكتروني",
+    "date": "التاريخ",
+    "na": "غير متوفر",
+    "adminResponse": "رد المسؤول",
+    "markAsResponded": "تحديد كتم الرد",
+    "alreadyResponded": "تم الرد مسبقاً",
+    "noContactsTitle": "لم يتم العثور على رسائل",
+    "noContactsDesc": "أنت على اطلاع دائم! لا توجد رسائل تواصل مطابقة لعرضك الحالي.",
+    "respondModalTitle": "تحديد استفسار الاتصال كـ 'تم الرد'",
+    "adminCommentLabel": "تعليق المسؤول (اختياري)",
+    "adminCommentPlaceholder": "أدخل أي ملاحظات حول كيفية التعامل مع هذا الاستفسار...",
+    "cancel": "إلغاء",
+    "responding": "جاري الرد...",
+    "confirmRespond": "تأكيد وتحديد كـ 'تم الرد'",
+    "title": "جهات اتصال المستخدم",
+    "totalContacts": "إجمالي جهات الاتصال",
+    "filterALL": "الكل",
+    "filterNOT_RESPONDED": "لم يتم الرد",
+    "filterRESPONDED": "تم الرد"
   }
 }

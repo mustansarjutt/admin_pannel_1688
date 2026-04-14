@@ -174,11 +174,6 @@
     "markAsSolved": "Mark as Solved",
     "solved": "Solved",
     "pending": "Pending",
-    "page": "Page",
-    "of": "of",
-    "previous": "Previous",
-    "next": "Next",
-    "rowsPerPage": "Rows per page:",
     "noComplaintsTitle": "No complaints found",
     "noComplaintsDesc": "You're all caught up! There are no complaints matching your current view.",
     "filterALL": "All",
@@ -192,6 +187,38 @@
     "adminCommentPlaceholder": "Enter any notes about how this was resolved...",
     "cancel": "Cancel",
     "confirmSolve": "Confirm & Solve",
-    "solving": "Solving..."
+    "solving": "Solving...",
+    "adminResponse": "Admin Response"
+  },
+  "pagination": {
+    "page": "Page",
+    "of": "of",
+    "previous": "Previous",
+    "next": "Next",
+    "rowsPerPage": "Rows per page:"
+  },
+  "contact": {
+    "notResponded": "Not Responded",
+    "responded": "Responded",
+    "userId": "User ID",
+    "email": "Email",
+    "date": "Date",
+    "na": "N/A",
+    "adminResponse": "Admin Response",
+    "markAsResponded": "Mark as Responded",
+    "alreadyResponded": "Already Responded",
+    "noContactsTitle": "No messages found",
+    "noContactsDesc": "You're all caught up! There are no contact messages matching your current view.",
+    "respondModalTitle": "Mark Contact Query as Responded",
+    "adminCommentLabel": "Admin Comment (Optional)",
+    "adminCommentPlaceholder": "Enter any notes about how this query was handled...",
+    "cancel": "Cancel",
+    "responding": "Responding...",
+    "confirmRespond": "Confirm & Mark Responded",
+    "title": "User Contacts",
+    "totalContacts": "Total Contacts",
+    "filterALL": "All",
+    "filterNOT_RESPONDED": "Not Responded",
+    "filterRESPONDED": "Responded"
   }
 }

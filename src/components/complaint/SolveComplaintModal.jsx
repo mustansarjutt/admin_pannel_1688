@@ -5,7 +5,7 @@ import { useState, useEffect } from "react";
 export default function SolveComplaintModal({
   isOpen,
   onClose,
-  onConfirm,
+  onConfirm
 }) {
   const { t } = useTranslation();
 

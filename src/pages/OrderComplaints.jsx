@@ -3,7 +3,7 @@ import { useTranslation } from "react-i18next";
 import CustomLoader from "../components/common/CustomLoader";
 import GenericError from "../components/common/GenericError";
 import { getAllComplaints } from "../api/complaints/getAllComplaints";
-import ComplaintPagination from "../components/complaint/ComplaintPagination";
+import Pagination from "../components/common/Pagination";
 import ComplaintCard from "../components/complaint/ComplaintsCard";
 import NoComplaints from "../components/complaint/NoComplaint";
 import SolveComplaintModal from "../components/complaint/SolveComplaintModal";
@@ -24,7 +24,7 @@ export default function OrderComplaints() {
   const [statusFilter, setStatusFilter] = useState("ALL");
 
   const [isModalOpen, setIsModalOpen] = useState(false);
-  const [editingComplaintId, setEditingComplaintId] = useState(null);
+  const [solvingComplaintId, setSolvingComplaintId] = useState(null);
 
   const fetchComplaints = async () => {
     setIsPageLoading(true);
@@ -53,11 +53,11 @@ export default function OrderComplaints() {
 
   const handleClickMarkAsSolve = async (id) => {
     setIsModalOpen(true);
-    setEditingComplaintId(id);
+    setSolvingComplaintId(id);
   };
 
   const handleMarkAsSolved = async (adminComment) => {
-    const { message, success } = await markAsSolved(editingComplaintId, { adminComment });
+    const { message, success } = await markAsSolved(solvingComplaintId, { adminComment });
 
     if (success) {
       toast.success(message);
@@ -105,13 +105,13 @@ export default function OrderComplaints() {
             <ComplaintCard
               key={complaint.id}
               complaint={complaint}
-              onCickMarkAsSolve={handleClickMarkAsSolve}
+              onClickMarkAsSolve={handleClickMarkAsSolve}
             />
           ))}
         </div>
       )}
       {meta && meta.totalPages > 0 && (
-        <ComplaintPagination
+        <Pagination
           meta={meta}
           page={page}
           setPage={setPage}
@@ -123,7 +123,7 @@ export default function OrderComplaints() {
         isOpen={isModalOpen}
         onClose={() => {
           setIsModalOpen(false);
-          setEditingComplaintId(null);
+          setSolvingComplaintId(null);
         }}
         onConfirm={handleMarkAsSolved}
       />
