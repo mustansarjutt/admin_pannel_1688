@@ -11,6 +11,7 @@ import CreateProduct from './pages/CreateProduct.jsx'
 import ProductDetail from './pages/ProductDetail.jsx'
 import OrderComplaints from './pages/OrderComplaints.jsx'
 import UserContacts from './pages/UserContacts.jsx'
+import ManageOrders from './pages/ManageOrders.jsx'
 import { Provider } from 'react-redux'
 import { store } from './app/store.js'
 
@@ -46,6 +47,10 @@ const router = createBrowserRouter([
       {
         path: "user-contacts",
         element: <UserContacts />
+      },
+      {
+        path: "manage-orders",
+        element: <ManageOrders />
       }
     ]
   }

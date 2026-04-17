@@ -16,7 +16,7 @@ export default function QuickActions() {
     {
       name: t("admin.manageOrders", "Manage Orders"),
       icon: ShoppingBag,
-      link: "/orders",
+      link: "/manage-orders",
       color: "text-blue-600",
       bg: "bg-blue-50",
     },

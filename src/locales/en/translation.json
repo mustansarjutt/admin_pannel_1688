@@ -220,5 +220,34 @@
     "filterALL": "All",
     "filterNOT_RESPONDED": "Not Responded",
     "filterRESPONDED": "Responded"
+  },
+  "manageOrder": {
+    "title": "Manage Orders",
+    "subtitle": "View and manage all customer orders",
+    "noOrdersFound": "No orders found matching your criteria.",
+    "customerInfo": "Customer Info",
+    "shippingAddress": "Shipping Address",
+    "items": "Items",
+    "currencySymbol": "EGP",
+    "totalAmount": "Total Amount",
+    "status": {
+      "ALL": "All",
+      "PENDING_PAYMENT": "Pending Payment",
+      "PAID": "Paid",
+      "PROCESSING": "Processing",
+      "DISPATCHED": "Dispatched",
+      "SHIPPED": "Shipped",
+      "CANCELED": "Canceled",
+      "RETURNED": "Returned"
+    },
+    "actions": {
+      "markProcessing": "Mark as Processing",
+      "markDispatched": "Dispatch Order",
+      "markShipped": "Mark as Shipped"
+    },
+    "emptyState": {
+      "title": "No Orders Found",
+      "description": "There are currently no orders matching your selected filter. Try changing the status or check back later."
+    }
   }
 }

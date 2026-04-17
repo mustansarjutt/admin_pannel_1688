@@ -220,5 +220,34 @@
     "filterALL": "الكل",
     "filterNOT_RESPONDED": "لم يتم الرد",
     "filterRESPONDED": "تم الرد"
+  },
+  "manageOrder": {
+    "title": "إدارة الطلبات",
+    "subtitle": "عرض وإدارة جميع طلبات العملاء",
+    "noOrdersFound": "لم يتم العثور على طلبات.",
+    "customerInfo": "معلومات العميل",
+    "shippingAddress": "عنوان الشحن",
+    "items": "المنتجات",
+    "currencySymbol": "ج.م",
+    "totalAmount": "المبلغ الإجمالي",
+    "status": {
+      "ALL": "الكل",
+      "PENDING_PAYMENT": "في انتظار الدفع",
+      "PAID": "تم الدفع",
+      "PROCESSING": "قيد التجهيز",
+      "DISPATCHED": "تم الإرسال",
+      "SHIPPED": "تم الشحن",
+      "CANCELED": "ملغى",
+      "RETURNED": "مرتجع"
+    },
+    "actions": {
+      "markProcessing": "تحديد كقيد التجهيز",
+      "markDispatched": "إرسال الطلب",
+      "markShipped": "تحديد كتم الشحن"
+    },
+    "emptyState": {
+      "title": "لم يتم العثور على طلبات",
+      "description": "لا توجد حاليًا طلبات تطابق الفلتر الذي حددته. حاول تغيير الحالة أو تحقق مرة أخرى لاحقًا."
+    }
   }
 }
