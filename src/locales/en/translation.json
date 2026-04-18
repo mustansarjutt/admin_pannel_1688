@@ -249,5 +249,30 @@
       "title": "No Orders Found",
       "description": "There are currently no orders matching your selected filter. Try changing the status or check back later."
     }
+  },
+  "signin": {
+    "adminTitle": "Admin Login",
+    "email": "Email address",
+    "emailPlaceholder": "admin@example.com",
+    "password": "Password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot your password?",
+    "submitting": "Signing in...",
+    "submitButton": "Sign in"
+  },
+  "adminOtp": {
+    "title": "Admin Verification",
+    "subtitle": "Enter the 6-digit code sent to",
+    "verifying": "Verifying...",
+    "verifyButton": "Verify Code",
+    "didntReceive": "Didn't receive the code?",
+    "resend": "Resend",
+    "backToLogin": "Back to Admin Login"
+  },
+  "unauthorized": {
+    "title": "Access Denied",
+    "description": "You need to be logged in to view this page. Please sign in to access your account.",
+    "loginButton": "Go to Login",
+    "homeButton": "Back to Home"
   }
 }
