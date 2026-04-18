@@ -4,7 +4,7 @@ import i18n from "../../i18n";
 export const addVariants = async (id, payload) => {
   try {
     const { data } = await api.post(`/product/${id}/variants`, { variants: payload }, {
-
+      withCredentials: true
     });
 
     return {

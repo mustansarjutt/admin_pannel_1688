@@ -4,7 +4,7 @@ import i18n from "../../i18n";
 export const markAsShipped = async (orderId) => {
   try {
     const { data } = await api.patch(`/order/${orderId}/mark-shipped`, {}, {
-
+      withCredentials: true
     });
 
     return {

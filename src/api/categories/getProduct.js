@@ -4,7 +4,7 @@ import i18n from "../../i18n";
 export const getProduct = async (slug) => {
   try {
     const { data } =  await api.get(`/product/${slug}`, {
-
+      withCredentials: true
     });
 
     return {

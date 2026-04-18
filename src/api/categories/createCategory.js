@@ -4,7 +4,7 @@ import i18n from "../../i18n";
 export const createCategory = async (payload) => {
   try {
     const { data } = await api.post("/category", payload, {
-
+      withCredentials: true
     });
 
     return {

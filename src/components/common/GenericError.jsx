@@ -9,7 +9,7 @@ export default function GenericError() {
   };
 
   return (
-    <div className="w-full min-h-100 flex flex-col items-center justify-center p-6 sm:p-8 bg-gray-50/50 rounded-xl">
+    <div className="w-full min-h-[80vh] flex flex-col items-center justify-center p-6 sm:p-8 bg-gray-50/50 rounded-xl">
       <div className="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mb-4">
         <AlertOctagon className="w-8 h-8 text-red-600" />
       </div>

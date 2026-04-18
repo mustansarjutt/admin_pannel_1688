@@ -153,9 +153,8 @@
     "adminTitle": "Admin Dashboard",
     "complaints": "Customer Complaints",
     "profile": "My Profile",
-    "signOut": "Sign Out",
-    "language": "Language",
-    "search": "Search orders, customers, or products..."
+    "logout": "Logout",
+    "language": "Language"
   },
   "footer": {
     "title": "Admin Dashboard",

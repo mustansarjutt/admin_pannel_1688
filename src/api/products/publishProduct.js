@@ -4,7 +4,7 @@ import i18n from "../../i18n";
 export const publishProduct = async (id) => {
   try {
     const { data } = await api.patch(`/product/${id}/publish`, {}, {
-      
+      withCredentials: true
     });
 
     return {

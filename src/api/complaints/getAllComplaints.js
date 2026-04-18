@@ -8,7 +8,10 @@ export const getAllComplaints = async (page, limit, status) => {
       ...(limit !== undefined && { limit }),
       ...(status !== undefined && { status })
     };
-    const { data } = await api.get("/complaint/all", { params });
+    const { data } = await api.get("/complaint/all", {
+      withCredentials: true,
+      params
+    });
 
     return {
       message: data?.message || i18n.t('commons.SUCCESS_DEFAULT'),

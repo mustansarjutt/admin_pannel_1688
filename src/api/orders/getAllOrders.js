@@ -10,6 +10,7 @@ export const getAllOrders = async (page, limit, status) => {
     };
 
     const { data } = await api.get("/order/all", {
+      withCredentials: true,
       params
     });
 

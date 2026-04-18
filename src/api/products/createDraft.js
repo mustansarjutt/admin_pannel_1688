@@ -4,7 +4,7 @@ import i18n from "../../i18n";
 export const createDraft = async (payload) => {
   try {
     const { data } = await api.post("/product/draft", payload, {
-
+      withCredentials: true
     });
 
     return {

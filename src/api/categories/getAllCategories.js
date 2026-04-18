@@ -10,7 +10,10 @@ export const getAllCategories = async (page, limit, search, isActive) => {
       ...(isActive !== undefined && { isActive })
     };
 
-    const { data } = await api.get("/category", { params });
+    const { data } = await api.get("/category", {
+      withCredentials: true,
+      params
+    });
 
     return {
       success: true,

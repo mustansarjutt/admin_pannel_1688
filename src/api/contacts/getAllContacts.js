@@ -8,7 +8,10 @@ export const getAllContacts = async (page, limit, status) => {
       ...(limit !== undefined && { limit }),
       ...(status !== undefined && { status })
     };
-    const { data } = await api.get("/contact", { params });
+    const { data } = await api.get("/contact", {
+      withCredentials: true,
+      params
+    });
 
     return {
       message: data?.message || i18n.t('commons.SUCCESS_DEFAULT'),

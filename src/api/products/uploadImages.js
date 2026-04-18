@@ -6,7 +6,8 @@ export const uploadImages = async (id, payload) => {
     const { data } = await api.post(`/product/${id}/images`, payload, {
       headers: {
         "Content-Type": "multipart/form-data"
-      }
+      },
+      withCredentials: true
     });
 
     return {

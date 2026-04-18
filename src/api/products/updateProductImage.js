@@ -6,7 +6,8 @@ export const updateProductImage = async (id, formData) => {
     const { data } = await api.patch(`/product/update-images/${id}`, formData, {
       headers: {
         "Content-Type": "mulipart/form-data"
-      }
+      },
+      withCredentials: true
     });
 
     return {

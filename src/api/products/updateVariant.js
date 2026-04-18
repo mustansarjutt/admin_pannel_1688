@@ -4,7 +4,7 @@ import i18n from "../../i18n";
 export const updateVariant = async (variantId, payload) => {
   try {
     const { data } = await api.patch(`/product/update-variant/${variantId}`, payload, {
-
+      withCredentials: true
     });
 
     return {
