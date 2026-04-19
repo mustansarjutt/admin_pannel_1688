@@ -273,5 +273,60 @@
     "description": "You need to be logged in to view this page. Please sign in to access your account.",
     "loginButton": "Go to Login",
     "homeButton": "Back to Home"
+  },
+  "reset": {
+    "title": "Reset your password",
+    "subtitle": "Enter your email address and we will send you a link to securely reset your password.",
+    "emailLabel": "Email address",
+    "emailPlaceholder": "you@example.com",
+    "submitButton": "Send Reset Link",
+    "sending": "Sending link...",
+    "backToLogin": "Back to log in"
+  },
+  "newPassword": {
+    "title": "Set new password",
+    "subtitle": "Enter the 6-digit code sent to your email and create a new secure password.",
+    "otpLabel": "6-Digit Verification Code",
+    "newPasswordLabel": "New Password",
+    "confirmPasswordLabel": "Confirm New Password",
+    "passwordRules": "Password must contain:",
+    "ruleLength": "At least 6 characters",
+    "ruleUpper": "One uppercase letter",
+    "ruleLower": "One lowercase letter",
+    "ruleSpecial": "One special character",
+    "passwordMismatch": "Passwords do not match",
+    "submitButton": "Update Password",
+    "submitting": "Updating...",
+    "backToLogin": "Back to log in"
+  },
+  "profile": {
+    "personalInfo": "Personal Information",
+    "memberSince": "Member since",
+    "removePhoto": "Remove Photo",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "email": "Email Address",
+    "emailHint": "Your email address cannot be changed.",
+    "saving": "Saving...",
+    "saveChanges": "Save Changes",
+    "security": "Security",
+    "securityHint": "Manage your password and security settings.",
+    "changePassword": "Change Password"
+  },
+  "changePassword": {
+    "title": "Change Password",
+    "subtitle": "Ensure your account is secure by choosing a strong password.",
+    "backToProfile": "Back to Profile",
+    "currentPasswordLabel": "Current Password",
+    "newPasswordLabel": "New Password",
+    "confirmPasswordLabel": "Confirm New Password",
+    "passwordRules": "Password must contain at least:",
+    "ruleLength": "6 characters",
+    "ruleUpper": "1 uppercase letter",
+    "ruleLower": "1 lowercase letter",
+    "ruleSpecial": "1 special character",
+    "passwordMismatch": "Passwords do not match.",
+    "submitButton": "Update Password",
+    "submitting": "Updating..."
   }
 }

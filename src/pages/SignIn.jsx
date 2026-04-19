@@ -139,6 +139,7 @@ export default function SignIn() {
               <div className="text-sm">
                 <Link
                   to="/forgot-password"
+                  replace
                   className="font-medium text-orange-600 hover:text-orange-500 transition-colors"
                 >
                   {t("signin.forgotPassword")}

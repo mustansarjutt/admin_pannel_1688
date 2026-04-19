@@ -14,9 +14,13 @@ import UserContacts from "./pages/UserContacts.jsx";
 import ManageOrders from "./pages/ManageOrders.jsx";
 import SignIn from "./pages/SignIn.jsx";
 import SignInVerification from "./pages/SignInVerification.jsx";
+import AuthGuard from "./components/common/AuthGuard.jsx";
+import ForgotPassword from "./pages/ForgotPassword.jsx";
+import ResetPassword from "./pages/ResetPassword.jsx";
 import { Provider } from "react-redux";
 import { store } from "./app/store.js";
-import AuthGuard from "./components/common/AuthGuard.jsx";
+import Profile from "./pages/Profile.jsx";
+import ChangePasswordPage from "./pages/ChangePassword.jsx";
 
 const router = createBrowserRouter([
   {
@@ -34,6 +38,14 @@ const router = createBrowserRouter([
       {
         path: "sign-in/verification",
         element: <SignInVerification />,
+      },
+      {
+        path: "forgot-password",
+        element: <ForgotPassword />
+      },
+      {
+        path: "reset-password",
+        element: <ResetPassword />
       },
       // protectedroutes
       {
@@ -92,6 +104,22 @@ const router = createBrowserRouter([
           </AuthGuard>
         ),
       },
+      {
+        path: "profile",
+        element: (
+          <AuthGuard>
+            <Profile />
+          </AuthGuard>
+        )
+      },
+      {
+        path: "change-password",
+        element: (
+          <AuthGuard>
+            <ChangePasswordPage />
+          </AuthGuard>
+        )
+      }
     ],
   },
 ]);

@@ -23,7 +23,7 @@ export default function App() {
   const location = useLocation();
   const navigate = useNavigate();
 
-  const hideLayoutRoutes = ["/sign-in", "/sign-in/verification"];
+  const hideLayoutRoutes = ["/sign-in", "/sign-in/verification", "/forgot-password", "/reset-password"];
   const shouldHide = hideLayoutRoutes.includes(location.pathname);
 
   useEffect(() => {
